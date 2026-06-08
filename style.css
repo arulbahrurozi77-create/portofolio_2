@@ -317,3 +317,30 @@ nav{background:rgba(255,255,255,.95)!important;border-bottom:1px solid #eee;}
   .nav-links{flex-wrap:wrap;justify-content:center;}
   .hero-img{max-width:220px!important;}
 }
+
+
+/* Mobile profile photo refinement */
+@media (max-width:768px){
+  #about.active{
+    gap:24px !important;
+    text-align:center;
+  }
+
+  .about-img{
+    width:65% !important;
+    max-width:180px !important;
+    aspect-ratio:1/1 !important;
+    object-fit:cover;
+    border-radius:16px;
+    margin:0 auto 12px;
+    display:block;
+  }
+
+  .hero-img{
+    max-width:180px !important;
+  }
+
+  .sec-header{
+    margin-bottom:32px;
+  }
+}
